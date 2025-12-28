@@ -1,0 +1,16 @@
+# TradeSmart PowerX Scanner Requirements
+
+# Core dependencies
+pandas>=2.3.3
+numpy>=2.2.1
+alpha-vantage>=3.0.0
+
+# GUI frameworks
+wxPython>=4.2.4
+streamlit>=1.40.0
+gradio>=5.0.0
+PyQt6>=6.7.0
+
+# Optional but recommended
+python-dateutil>=2.9.0
+pytz>=2025.2
